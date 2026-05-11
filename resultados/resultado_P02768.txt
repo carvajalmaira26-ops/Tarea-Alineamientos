@@ -1,0 +1,203 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1
+SV=2
+
+Length=609
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 ...  1239    0.0  
+sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 ...  21.6    1.0  
+sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein...  21.2    1.8  
+sp|P00582|DPO1_ECOLI DNA polymerase I OS=Escherichia coli (strain...  20.0    4.0  
+sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS ...  18.5    7.4  
+
+
+>sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 
+SV=2
+Length=609
+
+ Score = 1239 bits (3205),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 609/609 (100%), Positives = 609/609 (100%), Gaps = 0/609 (0%)
+
+Query  1    MKWVTFISLLFLFSSAYSRGVFRRDAHKSEVAHRFKDLGEENFKALVLIAFAQYLQQCPF  60
+            MKWVTFISLLFLFSSAYSRGVFRRDAHKSEVAHRFKDLGEENFKALVLIAFAQYLQQCPF
+Sbjct  1    MKWVTFISLLFLFSSAYSRGVFRRDAHKSEVAHRFKDLGEENFKALVLIAFAQYLQQCPF  60
+
+Query  61   EDHVKLVNEVTEFAKTCVADESAENCDKSLHTLFGDKLCTVATLRETYGEMADCCAKQEP  120
+            EDHVKLVNEVTEFAKTCVADESAENCDKSLHTLFGDKLCTVATLRETYGEMADCCAKQEP
+Sbjct  61   EDHVKLVNEVTEFAKTCVADESAENCDKSLHTLFGDKLCTVATLRETYGEMADCCAKQEP  120
+
+Query  121  ERNECFLQHKDDNPNLPRLVRPEVDVMCTAFHDNEETFLKKYLYEIARRHPYFYAPELLF  180
+            ERNECFLQHKDDNPNLPRLVRPEVDVMCTAFHDNEETFLKKYLYEIARRHPYFYAPELLF
+Sbjct  121  ERNECFLQHKDDNPNLPRLVRPEVDVMCTAFHDNEETFLKKYLYEIARRHPYFYAPELLF  180
+
+Query  181  FAKRYKAAFTECCQAADKAACLLPKLDELRDEGKASSAKQRLKCASLQKFGERAFKAWAV  240
+            FAKRYKAAFTECCQAADKAACLLPKLDELRDEGKASSAKQRLKCASLQKFGERAFKAWAV
+Sbjct  181  FAKRYKAAFTECCQAADKAACLLPKLDELRDEGKASSAKQRLKCASLQKFGERAFKAWAV  240
+
+Query  241  ARLSQRFPKAEFAEVSKLVTDLTKVHTECCHGDLLECADDRADLAKYICENQDSISSKLK  300
+            ARLSQRFPKAEFAEVSKLVTDLTKVHTECCHGDLLECADDRADLAKYICENQDSISSKLK
+Sbjct  241  ARLSQRFPKAEFAEVSKLVTDLTKVHTECCHGDLLECADDRADLAKYICENQDSISSKLK  300
+
+Query  301  ECCEKPLLEKSHCIAEVENDEMPADLPSLAADFVESKDVCKNYAEAKDVFLGMFLYEYAR  360
+            ECCEKPLLEKSHCIAEVENDEMPADLPSLAADFVESKDVCKNYAEAKDVFLGMFLYEYAR
+Sbjct  301  ECCEKPLLEKSHCIAEVENDEMPADLPSLAADFVESKDVCKNYAEAKDVFLGMFLYEYAR  360
+
+Query  361  RHPDYSVVLLLRLAKTYETTLEKCCAAADPHECYAKVFDEFKPLVEEPQNLIKQNCELFE  420
+            RHPDYSVVLLLRLAKTYETTLEKCCAAADPHECYAKVFDEFKPLVEEPQNLIKQNCELFE
+Sbjct  361  RHPDYSVVLLLRLAKTYETTLEKCCAAADPHECYAKVFDEFKPLVEEPQNLIKQNCELFE  420
+
+Query  421  QLGEYKFQNALLVRYTKKVPQVSTPTLVEVSRNLGKVGSKCCKHPEAKRMPCAEDYLSVV  480
+            QLGEYKFQNALLVRYTKKVPQVSTPTLVEVSRNLGKVGSKCCKHPEAKRMPCAEDYLSVV
+Sbjct  421  QLGEYKFQNALLVRYTKKVPQVSTPTLVEVSRNLGKVGSKCCKHPEAKRMPCAEDYLSVV  480
+
+Query  481  LNQLCVLHEKTPVSDRVTKCCTESLVNRRPCFSALEVDETYVPKEFNAETFTFHADICTL  540
+            LNQLCVLHEKTPVSDRVTKCCTESLVNRRPCFSALEVDETYVPKEFNAETFTFHADICTL
+Sbjct  481  LNQLCVLHEKTPVSDRVTKCCTESLVNRRPCFSALEVDETYVPKEFNAETFTFHADICTL  540
+
+Query  541  SEKERQIKKQTALVELVKHKPKATKEQLKAVMDDFAAFVEKCCKADDKETCFAEEGKKLV  600
+            SEKERQIKKQTALVELVKHKPKATKEQLKAVMDDFAAFVEKCCKADDKETCFAEEGKKLV
+Sbjct  541  SEKERQIKKQTALVELVKHKPKATKEQLKAVMDDFAAFVEKCCKADDKETCFAEEGKKLV  600
+
+Query  601  AASQAALGL  609
+            AASQAALGL
+Sbjct  601  AASQAALGL  609
+
+
+>sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 
+SV=2
+Length=154
+
+ Score = 21.6 bits (44),  Expect = 1.0, Method: Composition-based stats.
+ Identities = 19/66 (29%), Positives = 27/66 (41%), Gaps = 19/66 (29%)
+
+Query  363  PDYSVVLLLRLAKTYETTLEKCCAAADPHECYAKVFDEFKPLVEE-----PQNLIKQNCE  417
+            P +   +L+RL K +  TLEK              FD+FK L  E      ++L K    
+Sbjct  23   PGHGQEVLIRLFKGHPETLEK--------------FDKFKHLKSEDEMKASEDLKKHGAT  68
+
+Query  418  LFEQLG  423
+            +   LG
+Sbjct  69   VLTALG  74
+
+
+ Score = 19.6 bits (39),  Expect = 4.2, Method: Composition-based stats.
+ Identities = 12/41 (29%), Positives = 17/41 (41%), Gaps = 6/41 (15%)
+
+Query  311  SHCIAEVENDEMPADLPSLAADFVES------KDVCKNYAE  345
+            S CI +V   + P D  + A   +        KD+  NY E
+Sbjct  109  SECIIQVLQSKHPGDFGADAQGAMNKALELFRKDMASNYKE  149
+
+
+>sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein 
+OS=Homo sapiens OX=9606 GN=BRCA1 PE=1 SV=2
+Length=1863
+
+ Score = 21.2 bits (43),  Expect = 1.8, Method: Compositional matrix adjust.
+ Identities = 11/32 (34%), Positives = 11/32 (34%), Gaps = 0/32 (0%)
+
+Query  143  EVDVMCTAFHDNEETFLKKYLYEIARRHPYFY  174
+            E DV  T  H      L       A RHP  Y
+Sbjct  230  ETDVTNTEHHQPSNNDLNTTEKRAAERHPEKY  261
+
+
+ Score = 20.0 bits (40),  Expect = 3.6, Method: Compositional matrix adjust.
+ Identities = 5/10 (50%), Positives = 9/10 (90%), Gaps = 0/10 (0%)
+
+Query  353   MFLYEYARRH  362
+             M +Y++AR+H
+Sbjct  1663  MLVYKFARKH  1672
+
+
+ Score = 19.6 bits (39),  Expect = 5.2, Method: Compositional matrix adjust.
+ Identities = 12/46 (26%), Positives = 28/46 (61%), Gaps = 6/46 (13%)
+
+Query  295   ISSKLKECCEKPLLEKS---HCIA---EVENDEMPADLPSLAADFV  334
+             I S +K  C+K LLE++   H ++   E+ N+ +P+ + +++ + +
+Sbjct  986   IKSFVKTKCKKNLLEENFEEHSMSPEREMGNENIPSTVSTISRNNI  1031
+
+
+ Score = 19.2 bits (38),  Expect = 7.1, Method: Compositional matrix adjust.
+ Identities = 9/19 (47%), Positives = 12/19 (63%), Gaps = 4/19 (21%)
+
+Query  462   CKHPEAKRMPCAEDYLSVV  480
+             CKHPE K+    ++Y  VV
+Sbjct  1103  CKHPEIKK----QEYEEVV  1117
+
+
+>sp|P00582|DPO1_ECOLI DNA polymerase I OS=Escherichia coli (strain 
+K12) OX=83333 GN=polA PE=1 SV=1
+Length=928
+
+ Score = 20.0 bits (40),  Expect = 4.0, Method: Compositional matrix adjust.
+ Identities = 15/55 (27%), Positives = 22/55 (40%), Gaps = 10/55 (18%)
+
+Query  401  FKPLVEEPQNLIKQNCELFEQLG----------EYKFQNALLVRYTKKVPQVSTP  445
+             KPL + P      + E+ E+L           EY+    L   YT K+P +  P
+Sbjct  596  IKPLKKTPGGAPSTSEEVLEELALDYPLPKVILEYRGLAKLKSTYTDKLPLMINP  650
+
+
+ Score = 18.9 bits (37),  Expect = 9.5, Method: Compositional matrix adjust.
+ Identities = 5/17 (29%), Positives = 11/17 (65%), Gaps = 0/17 (0%)
+
+Query  136  LPRLVRPEVDVMCTAFH  152
+            LP ++ P+   + T++H
+Sbjct  644  LPLMINPKTGRVHTSYH  660
+
+
+>sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS 
+PE=1 SV=2
+Length=105
+
+ Score = 18.5 bits (36),  Expect = 7.4, Method: Composition-based stats.
+ Identities = 8/20 (40%), Positives = 12/20 (60%), Gaps = 0/20 (0%)
+
+Query  547  IKKQTALVELVKHKPKATKE  566
+            IKK+    +L+ +  KAT E
+Sbjct  86   IKKKEERADLIAYLKKATNE  105
+
+
+
+Lambda      K        H        a         alpha
+   0.321    0.133    0.404    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 3850300
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

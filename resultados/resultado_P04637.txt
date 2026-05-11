@@ -1,0 +1,130 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P04637|P53_HUMAN Cellular tumor antigen p53 OS=Homo sapiens
+OX=9606 GN=TP53 PE=1 SV=4
+
+Length=393
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P04637|P53_HUMAN Cellular tumor antigen p53 OS=Homo sapiens OX...  813     0.0  
+sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 ...  18.1    7.3  
+sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein...  18.5    7.7  
+sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 ...  18.1    8.2  
+
+
+>sp|P04637|P53_HUMAN Cellular tumor antigen p53 OS=Homo sapiens 
+OX=9606 GN=TP53 PE=1 SV=4
+Length=393
+
+ Score = 813 bits (2101),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 393/393 (100%), Positives = 393/393 (100%), Gaps = 0/393 (0%)
+
+Query  1    MEEPQSDPSVEPPLSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGP  60
+            MEEPQSDPSVEPPLSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGP
+Sbjct  1    MEEPQSDPSVEPPLSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGP  60
+
+Query  61   DEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAK  120
+            DEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAK
+Sbjct  61   DEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAK  120
+
+Query  121  SVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHE  180
+            SVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHE
+Sbjct  121  SVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHE  180
+
+Query  181  RCSDSDGLAPPQHLIRVEGNLRVEYLDDRNTFRHSVVVPYEPPEVGSDCTTIHYNYMCNS  240
+            RCSDSDGLAPPQHLIRVEGNLRVEYLDDRNTFRHSVVVPYEPPEVGSDCTTIHYNYMCNS
+Sbjct  181  RCSDSDGLAPPQHLIRVEGNLRVEYLDDRNTFRHSVVVPYEPPEVGSDCTTIHYNYMCNS  240
+
+Query  241  SCMGGMNRRPILTIITLEDSSGNLLGRNSFEVRVCACPGRDRRTEEENLRKKGEPHHELP  300
+            SCMGGMNRRPILTIITLEDSSGNLLGRNSFEVRVCACPGRDRRTEEENLRKKGEPHHELP
+Sbjct  241  SCMGGMNRRPILTIITLEDSSGNLLGRNSFEVRVCACPGRDRRTEEENLRKKGEPHHELP  300
+
+Query  301  PGSTKRALPNNTSSSPQPKKKPLDGEYFTLQIRGRERFEMFRELNEALELKDAQAGKEPG  360
+            PGSTKRALPNNTSSSPQPKKKPLDGEYFTLQIRGRERFEMFRELNEALELKDAQAGKEPG
+Sbjct  301  PGSTKRALPNNTSSSPQPKKKPLDGEYFTLQIRGRERFEMFRELNEALELKDAQAGKEPG  360
+
+Query  361  GSRAHSSHLKSKKGQSTSRHKKLMFKTEGPDSD  393
+            GSRAHSSHLKSKKGQSTSRHKKLMFKTEGPDSD
+Sbjct  361  GSRAHSSHLKSKKGQSTSRHKKLMFKTEGPDSD  393
+
+
+>sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 
+SV=2
+Length=154
+
+ Score = 18.1 bits (35),  Expect = 7.3, Method: Compositional matrix adjust.
+ Identities = 8/27 (30%), Positives = 16/27 (59%), Gaps = 0/27 (0%)
+
+Query  336  ERFEMFRELNEALELKDAQAGKEPGGS  362
+            E+F+ F+ L    E+K ++  K+ G +
+Sbjct  42   EKFDKFKHLKSEDEMKASEDLKKHGAT  68
+
+
+>sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein 
+OS=Homo sapiens OX=9606 GN=BRCA1 PE=1 SV=2
+Length=1863
+
+ Score = 18.5 bits (36),  Expect = 7.7, Method: Compositional matrix adjust.
+ Identities = 11/32 (34%), Positives = 15/32 (47%), Gaps = 4/32 (13%)
+
+Query  264   LLGRNSFEVRVCACPGRD----RRTEEENLRK  291
+             +L  + FEVR     GR+    +R  E   RK
+Sbjct  1728  MLNEHDFEVRGDVVNGRNHQGPKRARESQDRK  1759
+
+
+>sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 
+SV=2
+Length=609
+
+ Score = 18.1 bits (35),  Expect = 8.2, Method: Compositional matrix adjust.
+ Identities = 7/13 (54%), Positives = 7/13 (54%), Gaps = 0/13 (0%)
+
+Query  223  PEVGSDCTTIHYN  235
+            PEV   CT  H N
+Sbjct  142  PEVDVMCTAFHDN  154
+
+
+
+Lambda      K        H        a         alpha
+   0.314    0.131    0.404    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 2397420
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

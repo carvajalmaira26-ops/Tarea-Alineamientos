@@ -1,0 +1,163 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P31749|AKT1_HUMAN RAC-alpha serine/threonine-protein kinase
+OS=Homo sapiens OX=9606 GN=AKT1 PE=1 SV=2
+
+Length=480
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P31749|AKT1_HUMAN RAC-alpha serine/threonine-protein kinase OS...  1004    0.0  
+sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo sap...  51.6    6e-10
+sp|Q9BYF1|ACE2_HUMAN Angiotensin-converting enzyme 2 OS=Homo sapi...  23.1    0.31 
+sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS ...  21.2    0.62 
+sp|P68871|HBB_HUMAN Hemoglobin subunit beta OS=Homo sapiens OX=96...  18.1    8.7  
+
+
+>sp|P31749|AKT1_HUMAN RAC-alpha serine/threonine-protein kinase 
+OS=Homo sapiens OX=9606 GN=AKT1 PE=1 SV=2
+Length=480
+
+ Score = 1004 bits (2595),  Expect = 0.0, Method: Compositional matrix adjust.
+ Identities = 480/480 (100%), Positives = 480/480 (100%), Gaps = 0/480 (0%)
+
+Query  1    MSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQC  60
+            MSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQC
+Sbjct  1    MSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQC  60
+
+Query  61   QLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQEEEEMDF  120
+            QLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQEEEEMDF
+Sbjct  61   QLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQEEEEMDF  120
+
+Query  121  RSGSPSDNSGAEEMEVSLAKPKHRVTMNEFEYLKLLGKGTFGKVILVKEKATGRYYAMKI  180
+            RSGSPSDNSGAEEMEVSLAKPKHRVTMNEFEYLKLLGKGTFGKVILVKEKATGRYYAMKI
+Sbjct  121  RSGSPSDNSGAEEMEVSLAKPKHRVTMNEFEYLKLLGKGTFGKVILVKEKATGRYYAMKI  180
+
+Query  181  LKKEVIVAKDEVAHTLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLS  240
+            LKKEVIVAKDEVAHTLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLS
+Sbjct  181  LKKEVIVAKDEVAHTLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLS  240
+
+Query  241  RERVFSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLCKEGI  300
+            RERVFSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLCKEGI
+Sbjct  241  RERVFSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLCKEGI  300
+
+Query  301  KDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFEL  360
+            KDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFEL
+Sbjct  301  KDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFEL  360
+
+Query  361  ILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKK  420
+            ILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKK
+Sbjct  361  ILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKK  420
+
+Query  421  LSPPFKPQVTSETDTRYFDEEFTAQMITITPPDQDDSMECVDSERRPHFPQFSYSASGTA  480
+            LSPPFKPQVTSETDTRYFDEEFTAQMITITPPDQDDSMECVDSERRPHFPQFSYSASGTA
+Sbjct  421  LSPPFKPQVTSETDTRYFDEEFTAQMITITPPDQDDSMECVDSERRPHFPQFSYSASGTA  480
+
+
+>sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo 
+sapiens OX=9606 GN=EGFR PE=1 SV=2
+Length=1210
+
+ Score = 51.6 bits (122),  Expect = 6e-10, Method: Compositional matrix adjust.
+ Identities = 54/226 (24%), Positives = 90/226 (40%), Gaps = 59/226 (26%)
+
+Query  149  EFEYLKLLGKGTFGKV---------------ILVKE--KATGRYYAMKILKKEVIVAKDE  191
+            EF+ +K+LG G FG V               + +KE  +AT      +IL +  ++A  +
+Sbjct  711  EFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVD  770
+
+Query  192  VAH-------TLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLSRERV  244
+              H        LT    L     PF   L Y  +  D +        G +   +      
+Sbjct  771  NPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNI--------GSQYLLN------  816
+
+Query  245  FSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLC-------K  297
+                    +  +I   ++YL  ++ +V+RDL   N+++    H+KITDFGL        K
+Sbjct  817  --------WCVQIAKGMNYLE-DRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEK  867
+
+Query  298  EGIKDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMM  343
+            E   +G  +       +++A E +    Y    D W  GV ++E+M
+Sbjct  868  EYHAEGGKVPI-----KWMALESILHRIYTHQSDVWSYGVTVWELM  908
+
+
+>sp|Q9BYF1|ACE2_HUMAN Angiotensin-converting enzyme 2 OS=Homo 
+sapiens OX=9606 GN=ACE2 PE=1 SV=2
+Length=805
+
+ Score = 23.1 bits (48),  Expect = 0.31, Method: Compositional matrix adjust.
+ Identities = 23/81 (28%), Positives = 32/81 (40%), Gaps = 10/81 (12%)
+
+Query  27   FLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQCQLMKTERPRPNTFIIRCLQWTTVIER  86
+            F + ND +FI Y  R     Q       F  A CQ  K E P     I      T   ++
+Sbjct  504  FHVSNDYSFIRYYTRTLYQFQ-------FQEALCQAAKHEGPLHKCDISNS---TEAGQK  553
+
+Query  87   TFHVETPEEREEWTTAIQTVA  107
+             F++    + E WT A++ V 
+Sbjct  554  LFNMLRLGKSEPWTLALENVV  574
+
+
+>sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS 
+PE=1 SV=2
+Length=105
+
+ Score = 21.2 bits (43),  Expect = 0.62, Method: Composition-based stats.
+ Identities = 11/34 (32%), Positives = 17/34 (50%), Gaps = 0/34 (0%)
+
+Query  359  ELILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRL  392
+            E  LME +  P+   P  K +  G+ KK+ +  L
+Sbjct  62   EDTLMEYLENPKKYIPGTKMIFVGIKKKEERADL  95
+
+
+>sp|P68871|HBB_HUMAN Hemoglobin subunit beta OS=Homo sapiens OX=9606 
+GN=HBB PE=1 SV=2
+Length=147
+
+ Score = 18.1 bits (35),  Expect = 8.7, Method: Composition-based stats.
+ Identities = 9/23 (39%), Positives = 12/23 (52%), Gaps = 0/23 (0%)
+
+Query  372  LGPEAKSLLSGLLKKDPKQRLGG  394
+            L PE KS ++ L  K     +GG
+Sbjct  4    LTPEEKSAVTALWGKVNVDEVGG  26
+
+
+
+Lambda      K        H        a         alpha
+   0.319    0.136    0.410    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 2980460
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

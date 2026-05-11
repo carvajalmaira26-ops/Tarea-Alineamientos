@@ -1,0 +1,165 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1
+SV=2
+
+Length=154
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 ...  312     1e-114
+sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 ...  21.6    0.25  
+sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo sap...  18.9    1.7   
+sp|P04637|P53_HUMAN Cellular tumor antigen p53 OS=Homo sapiens OX...  18.1    3.0   
+sp|P01375|TNFA_HUMAN Tumor necrosis factor OS=Homo sapiens OX=960...  17.7    3.6   
+sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein...  17.7    4.6   
+sp|P0A7G6|RECA_ECOLI Protein RecA OS=Escherichia coli (strain K12...  17.3    5.7   
+
+
+>sp|P02144|MYG_HUMAN Myoglobin OS=Homo sapiens OX=9606 GN=MB PE=1 
+SV=2
+Length=154
+
+ Score = 312 bits (800),  Expect = 1e-114, Method: Compositional matrix adjust.
+ Identities = 154/154 (100%), Positives = 154/154 (100%), Gaps = 0/154 (0%)
+
+Query  1    MGLSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEMKASE  60
+            MGLSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEMKASE
+Sbjct  1    MGLSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEMKASE  60
+
+Query  61   DLKKHGATVLTALGGILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFISECIIQVLQSKH  120
+            DLKKHGATVLTALGGILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFISECIIQVLQSKH
+Sbjct  61   DLKKHGATVLTALGGILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFISECIIQVLQSKH  120
+
+Query  121  PGDFGADAQGAMNKALELFRKDMASNYKELGFQG  154
+            PGDFGADAQGAMNKALELFRKDMASNYKELGFQG
+Sbjct  121  PGDFGADAQGAMNKALELFRKDMASNYKELGFQG  154
+
+
+>sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 
+SV=2
+Length=609
+
+ Score = 21.6 bits (44),  Expect = 0.25, Method: Composition-based stats.
+ Identities = 19/66 (29%), Positives = 27/66 (41%), Gaps = 19/66 (29%)
+
+Query  23   PGHGQEVLIRLFKGHPETLEK--------------FDKFKHLKSEDEMKASEDLKKHGAT  68
+            P +   +L+RL K +  TLEK              FD+FK L  E      ++L K    
+Sbjct  363  PDYSVVLLLRLAKTYETTLEKCCAAADPHECYAKVFDEFKPLVEE-----PQNLIKQNCE  417
+
+Query  69   VLTALG  74
+            +   LG
+Sbjct  418  LFEQLG  423
+
+
+ Score = 19.6 bits (39),  Expect = 1.1, Method: Composition-based stats.
+ Identities = 12/41 (29%), Positives = 17/41 (41%), Gaps = 6/41 (15%)
+
+Query  109  SECIIQVLQSKHPGDFGADAQGAMNKALELFRKDMASNYKE  149
+            S CI +V   + P D  + A   +        KD+  NY E
+Sbjct  311  SHCIAEVENDEMPADLPSLAADFVES------KDVCKNYAE  345
+
+
+>sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo 
+sapiens OX=9606 GN=EGFR PE=1 SV=2
+Length=1210
+
+ Score = 18.9 bits (37),  Expect = 1.7, Method: Composition-based stats.
+ Identities = 11/35 (31%), Positives = 16/35 (46%), Gaps = 6/35 (17%)
+
+Query  75   GILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFIS  109
+            G+ K  G  E E       HA   K+P+K++   S
+Sbjct  857  GLAKLLGAEEKEY------HAEGGKVPIKWMALES  885
+
+
+>sp|P04637|P53_HUMAN Cellular tumor antigen p53 OS=Homo sapiens 
+OX=9606 GN=TP53 PE=1 SV=4
+Length=393
+
+ Score = 18.1 bits (35),  Expect = 3.0, Method: Compositional matrix adjust.
+ Identities = 8/27 (30%), Positives = 16/27 (59%), Gaps = 0/27 (0%)
+
+Query  42   EKFDKFKHLKSEDEMKASEDLKKHGAT  68
+            E+F+ F+ L    E+K ++  K+ G +
+Sbjct  336  ERFEMFRELNEALELKDAQAGKEPGGS  362
+
+
+>sp|P01375|TNFA_HUMAN Tumor necrosis factor OS=Homo sapiens OX=9606 
+GN=TNF PE=1 SV=1
+Length=233
+
+ Score = 17.7 bits (34),  Expect = 3.6, Method: Compositional matrix adjust.
+ Identities = 6/15 (40%), Positives = 9/15 (60%), Gaps = 0/15 (0%)
+
+Query  87   IKPLAQSHATKHKIP  101
+            I PLAQ+  +  + P
+Sbjct  70   ISPLAQAVRSSSRTP  84
+
+
+>sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein 
+OS=Homo sapiens OX=9606 GN=BRCA1 PE=1 SV=2
+Length=1863
+
+ Score = 17.7 bits (34),  Expect = 4.6, Method: Composition-based stats.
+ Identities = 11/38 (29%), Positives = 17/38 (45%), Gaps = 0/38 (0%)
+
+Query  59   SEDLKKHGATVLTALGGILKKKGHHEAEIKPLAQSHAT  96
+            S  LKK    V        + +G +E+ IKP+   + T
+Sbjct  889  SGSLKKQSPKVTFECEQKEENQGKNESNIKPVQTVNIT  926
+
+
+>sp|P0A7G6|RECA_ECOLI Protein RecA OS=Escherichia coli (strain 
+K12) OX=83333 GN=recA PE=1 SV=2
+Length=353
+
+ Score = 17.3 bits (33),  Expect = 5.7, Method: Compositional matrix adjust.
+ Identities = 8/32 (25%), Positives = 15/32 (47%), Gaps = 0/32 (0%)
+
+Query  15   WGKVEADIPGHGQEVLIRLFKGHPETLEKFDK  46
+            W   + +  G G+       K +PET ++ +K
+Sbjct  291  WYSYKGEKIGQGKANATAWLKDNPETAKEIEK  322
+
+
+
+Lambda      K        H        a         alpha
+   0.316    0.135    0.398    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 791430
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

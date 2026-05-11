@@ -1,0 +1,117 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 SV=1
+
+Length=110
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 SV=1  223     7e-81
+sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo sap...  19.6    0.66 
+sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein...  17.3    3.6  
+sp|P0A7G6|RECA_ECOLI Protein RecA OS=Escherichia coli (strain K12...  16.5    6.2  
+
+
+>sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 
+SV=1
+Length=110
+
+ Score = 223 bits (569),  Expect = 7e-81, Method: Compositional matrix adjust.
+ Identities = 110/110 (100%), Positives = 110/110 (100%), Gaps = 0/110 (0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+>sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo 
+sapiens OX=9606 GN=EGFR PE=1 SV=2
+Length=1210
+
+ Score = 19.6 bits (39),  Expect = 0.66, Method: Composition-based stats.
+ Identities = 6/12 (50%), Positives = 9/12 (75%), Gaps = 0/12 (0%)
+
+Query  45    ERGFFYTPKTRR  56
+             ++GFF +P T R
+Sbjct  1020  QQGFFSSPSTSR  1031
+
+
+ Score = 17.7 bits (34),  Expect = 2.5, Method: Composition-based stats.
+ Identities = 4/5 (80%), Positives = 5/5 (100%), Gaps = 0/5 (0%)
+
+Query  17   WGPDP  21
+            WGP+P
+Sbjct  516  WGPEP  520
+
+
+>sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein 
+OS=Homo sapiens OX=9606 GN=BRCA1 PE=1 SV=2
+Length=1863
+
+ Score = 17.3 bits (33),  Expect = 3.6, Method: Composition-based stats.
+ Identities = 5/12 (42%), Positives = 9/12 (75%), Gaps = 0/12 (0%)
+
+Query  52    PKTRREAEDLQV  63
+             PK  RE++D ++
+Sbjct  1749  PKRARESQDRKI  1760
+
+
+>sp|P0A7G6|RECA_ECOLI Protein RecA OS=Escherichia coli (strain 
+K12) OX=83333 GN=recA PE=1 SV=2
+Length=353
+
+ Score = 16.5 bits (31),  Expect = 6.2, Method: Composition-based stats.
+ Identities = 4/16 (25%), Positives = 11/16 (69%), Gaps = 0/16 (0%)
+
+Query  8   LPLLALLALWGPDPAA  23
+           LP+  ++ ++GP+ + 
+Sbjct  57  LPMGRIVEIYGPESSG  72
+
+
+
+Lambda      K        H        a         alpha
+   0.323    0.141    0.453    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 502250
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

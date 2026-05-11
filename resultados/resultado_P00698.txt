@@ -1,0 +1,121 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P00698|LYSC_CHICK Lysozyme C OS=Gallus gallus OX=9031 GN=LYZ PE=1
+SV=1
+
+Length=147
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P00698|LYSC_CHICK Lysozyme C OS=Gallus gallus OX=9031 GN=LYZ P...  300     5e-110
+sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein...  20.0    0.64  
+sp|Q9BYF1|ACE2_HUMAN Angiotensin-converting enzyme 2 OS=Homo sapi...  16.9    6.4   
+
+
+>sp|P00698|LYSC_CHICK Lysozyme C OS=Gallus gallus OX=9031 GN=LYZ 
+PE=1 SV=1
+Length=147
+
+ Score = 300 bits (768),  Expect = 5e-110, Method: Compositional matrix adjust.
+ Identities = 147/147 (100%), Positives = 147/147 (100%), Gaps = 0/147 (0%)
+
+Query  1    MRSLLILVLCFLPLAALGKVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQA  60
+            MRSLLILVLCFLPLAALGKVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQA
+Sbjct  1    MRSLLILVLCFLPLAALGKVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQA  60
+
+Query  61   TNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDG  120
+            TNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDG
+Sbjct  61   TNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDG  120
+
+Query  121  NGMNAWVAWRNRCKGTDVQAWIRGCRL  147
+            NGMNAWVAWRNRCKGTDVQAWIRGCRL
+Sbjct  121  NGMNAWVAWRNRCKGTDVQAWIRGCRL  147
+
+
+>sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein 
+OS=Homo sapiens OX=9606 GN=BRCA1 PE=1 SV=2
+Length=1863
+
+ Score = 20.0 bits (40),  Expect = 0.64, Method: Composition-based stats.
+ Identities = 7/13 (54%), Positives = 9/13 (69%), Gaps = 0/13 (0%)
+
+Query  78   SRWWCNDGRTPGS  90
+            S+  CND RTP +
+Sbjct  324  SKETCNDRRTPST  336
+
+
+ Score = 18.1 bits (35),  Expect = 3.1, Method: Composition-based stats.
+ Identities = 7/17 (41%), Positives = 10/17 (59%), Gaps = 0/17 (0%)
+
+Query  83    NDGRTPGSRNLCNIPCS  99
+             ++ R P S  + NIP S
+Sbjct  1580  SEDRAPESARVGNIPSS  1596
+
+
+ Score = 17.3 bits (33),  Expect = 5.0, Method: Composition-based stats.
+ Identities = 15/64 (23%), Positives = 27/64 (42%), Gaps = 7/64 (11%)
+
+Query  29   AMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGST---DYGILQINSRWWCNDG  85
+            A +RH  + Y+G S+ N           NT A++   + S+       + +    +CN  
+Sbjct  253  AAERHP-EKYQGSSVSNLHVEP---CGTNTHASSLQHENSSLLLTKDRMNVEKAEFCNKS  308
+
+Query  86   RTPG  89
+            + PG
+Sbjct  309  KQPG  312
+
+
+>sp|Q9BYF1|ACE2_HUMAN Angiotensin-converting enzyme 2 OS=Homo 
+sapiens OX=9606 GN=ACE2 PE=1 SV=2
+Length=805
+
+ Score = 16.9 bits (32),  Expect = 6.4, Method: Composition-based stats.
+ Identities = 4/7 (57%), Positives = 6/7 (86%), Gaps = 0/7 (0%)
+
+Query  125  AWVAWRN  131
+            AW +WR+
+Sbjct  164  AWESWRS  170
+
+
+
+Lambda      K        H        a         alpha
+   0.323    0.135    0.458    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 741520
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

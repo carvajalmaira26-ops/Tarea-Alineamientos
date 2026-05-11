@@ -1,0 +1,176 @@
+BLASTP 2.12.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: proteinas.fasta
+           15 sequences; 7,775 total letters
+
+
+
+Query= sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS
+PE=1 SV=2
+
+Length=105
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS ...  216     6e-78
+sp|P31749|AKT1_HUMAN RAC-alpha serine/threonine-protein kinase OS...  21.2    0.14 
+sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 ...  18.5    1.3  
+sp|Q9BYF1|ACE2_HUMAN Angiotensin-converting enzyme 2 OS=Homo sapi...  16.5    5.6  
+sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein...  16.5    6.4  
+sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo sap...  16.5    6.5  
+
+
+>sp|P99999|CYC_HUMAN Cytochrome c OS=Homo sapiens OX=9606 GN=CYCS 
+PE=1 SV=2
+Length=105
+
+ Score = 216 bits (549),  Expect = 6e-78, Method: Compositional matrix adjust.
+ Identities = 105/105 (100%), Positives = 105/105 (100%), Gaps = 0/105 (0%)
+
+Query  1    MGDVEKGKKIFIMKCSQCHTVEKGGKHKTGPNLHGLFGRKTGQAPGYSYTAANKNKGIIW  60
+            MGDVEKGKKIFIMKCSQCHTVEKGGKHKTGPNLHGLFGRKTGQAPGYSYTAANKNKGIIW
+Sbjct  1    MGDVEKGKKIFIMKCSQCHTVEKGGKHKTGPNLHGLFGRKTGQAPGYSYTAANKNKGIIW  60
+
+Query  61   GEDTLMEYLENPKKYIPGTKMIFVGIKKKEERADLIAYLKKATNE  105
+            GEDTLMEYLENPKKYIPGTKMIFVGIKKKEERADLIAYLKKATNE
+Sbjct  61   GEDTLMEYLENPKKYIPGTKMIFVGIKKKEERADLIAYLKKATNE  105
+
+
+>sp|P31749|AKT1_HUMAN RAC-alpha serine/threonine-protein kinase 
+OS=Homo sapiens OX=9606 GN=AKT1 PE=1 SV=2
+Length=480
+
+ Score = 21.2 bits (43),  Expect = 0.14, Method: Composition-based stats.
+ Identities = 11/34 (32%), Positives = 17/34 (50%), Gaps = 0/34 (0%)
+
+Query  62   EDTLMEYLENPKKYIPGTKMIFVGIKKKEERADL  95
+            E  LME +  P+   P  K +  G+ KK+ +  L
+Sbjct  359  ELILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRL  392
+
+
+ Score = 16.9 bits (32),  Expect = 4.7, Method: Composition-based stats.
+ Identities = 7/26 (27%), Positives = 15/26 (58%), Gaps = 0/26 (0%)
+
+Query  66   MEYLENPKKYIPGTKMIFVGIKKKEE  91
+            +E  E  +++    + +  G+KK+EE
+Sbjct  90   VETPEEREEWTTAIQTVADGLKKQEE  115
+
+
+ Score = 16.5 bits (31),  Expect = 5.0, Method: Composition-based stats.
+ Identities = 8/21 (38%), Positives = 11/21 (52%), Gaps = 0/21 (0%)
+
+Query  11  FIMKCSQCHTVEKGGKHKTGP  31
+           FI++C Q  TV +   H   P
+Sbjct  73  FIIRCLQWTTVIERTFHVETP  93
+
+
+>sp|P02768|ALBU_HUMAN Albumin OS=Homo sapiens OX=9606 GN=ALB PE=1 
+SV=2
+Length=609
+
+ Score = 18.5 bits (36),  Expect = 1.3, Method: Composition-based stats.
+ Identities = 8/20 (40%), Positives = 12/20 (60%), Gaps = 0/20 (0%)
+
+Query  86   IKKKEERADLIAYLKKATNE  105
+            IKK+    +L+ +  KAT E
+Sbjct  547  IKKQTALVELVKHKPKATKE  566
+
+
+ Score = 16.5 bits (31),  Expect = 5.5, Method: Composition-based stats.
+ Identities = 6/9 (67%), Positives = 7/9 (78%), Gaps = 0/9 (0%)
+
+Query  32  NLHGLFGRK  40
+           +LH LFG K
+Sbjct  89  SLHTLFGDK  97
+
+
+>sp|Q9BYF1|ACE2_HUMAN Angiotensin-converting enzyme 2 OS=Homo 
+sapiens OX=9606 GN=ACE2 PE=1 SV=2
+Length=805
+
+ Score = 16.5 bits (31),  Expect = 5.6, Method: Composition-based stats.
+ Identities = 4/12 (33%), Positives = 10/12 (83%), Gaps = 0/12 (0%)
+
+Query  81   MIFVGIKKKEER  92
+            +IF GI+ ++++
+Sbjct  760  LIFTGIRDRKKK  771
+
+
+ Score = 15.8 bits (29),  Expect = 9.1, Method: Composition-based stats.
+ Identities = 5/10 (50%), Positives = 9/10 (90%), Gaps = 0/10 (0%)
+
+Query  54   KNKGIIWGED  63
+            KN+ I++GE+
+Sbjct  659  KNQMILFGEE  668
+
+
+>sp|P38398|BRCA1_HUMAN Breast cancer type 1 susceptibility protein 
+OS=Homo sapiens OX=9606 GN=BRCA1 PE=1 SV=2
+Length=1863
+
+ Score = 16.5 bits (31),  Expect = 6.4, Method: Composition-based stats.
+ Identities = 7/18 (39%), Positives = 11/18 (61%), Gaps = 0/18 (0%)
+
+Query  73    KKYIPGTKMIFVGIKKKE  90
+             K+ +PG+      IKK+E
+Sbjct  1095  KQSLPGSNCKHPEIKKQE  1112
+
+
+ Score = 15.8 bits (29),  Expect = 9.4, Method: Composition-based stats.
+ Identities = 5/7 (71%), Positives = 5/7 (71%), Gaps = 0/7 (0%)
+
+Query  31   PNLHGLF  37
+            PN HGL 
+Sbjct  968  PNKHGLL  974
+
+
+>sp|P00533|EGFR_HUMAN Epidermal growth factor receptor OS=Homo 
+sapiens OX=9606 GN=EGFR PE=1 SV=2
+Length=1210
+
+ Score = 16.5 bits (31),  Expect = 6.5, Method: Composition-based stats.
+ Identities = 4/6 (67%), Positives = 5/6 (83%), Gaps = 0/6 (0%)
+
+Query  14   KCSQCH  19
+            +C QCH
+Sbjct  554  ECIQCH  559
+
+
+
+Lambda      K        H        a         alpha
+   0.315    0.136    0.407    0.792     4.96 
+
+Gapped
+Lambda      K        H        a         alpha    sigma
+   0.267   0.0410    0.140     1.90     42.6     43.6 
+
+Effective search space used: 466375
+
+
+  Database: proteinas.fasta
+    Posted date:  May 9, 2026  12:48 PM
+  Number of letters in database: 7,775
+  Number of sequences in database:  15
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40
